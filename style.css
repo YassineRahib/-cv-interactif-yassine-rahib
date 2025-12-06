@@ -1,0 +1,40 @@
+:root{
+	--bg:#f8f9fa;
+	--card:#ffffff;
+	--muted:#6c757d;
+}
+body{
+	background:var(--bg);
+	color:#212529;
+	font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+.sticky-card{
+	position: sticky;
+	top: 1rem;
+}
+.profile-img{
+	width: 140px;
+	height: 140px;
+	object-fit: cover;
+	border: 4px solid rgba(0,0,0,0.05);
+}
+/* Navigation */
+.nav-link.active{background:#0d6efd;color:#fff}
+.nav-link{color:var(--muted)}
+.nav-link:hover{color:#0d6efd}
+
+/* Skills */
+.progress.skill{height:14px;background:#e9ecef;border-radius:999px;overflow:hidden}
+.progress.skill .progress-bar{width:0;height:100%;background:linear-gradient(90deg,#0d6efd,#6610f2);transition:width 1s ease}
+
+/* Cards */
+.card{border-radius:12px}
+
+/* Header */
+header{box-shadow:0 1px 0 rgba(0,0,0,0.05)}
+
+/* Print styles */
+@media print{
+	header, .nav, .sticky-card .btn, .btn{display:none !important}
+	body{background:white}
+}
